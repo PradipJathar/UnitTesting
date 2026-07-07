@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="UnitTesting/UnitTesting.csproj" />
+  <Project Path="UnitTestingMSTest/UnitTestingMSTest.csproj" />
+</Solution>
